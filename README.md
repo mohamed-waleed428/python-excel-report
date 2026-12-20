@@ -1,2 +1,16 @@
 # python-excel-report
-Python script for building Excel reports.
+
+A Python script for building Excel reports.
+
+## How to run
+
+```bash
+python report_builder.py
+```
+
+## Files
+
+- `report_builder.py` — the report builder script.
+
+
+
